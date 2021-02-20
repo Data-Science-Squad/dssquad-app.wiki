@@ -1,4 +1,4 @@
-The app should be hosted on Streamlit Sharing and deployed directly from the main branch of the the `dssquad-app` repository. The main branch is always deployable and should not be used for development. App features (e.g. navigation, graphs, code changes, etc.) should be developed in "feature branches" and merged into the main branch via pull requests. The repo administrator will review the pull request and accept it.
+The app is hosted on Streamlit Sharing and deployed directly from the `main` (production) and `develop` (development) branches. hese branches should always be deployable and new application features are not pushed to these branches directly. App features (e.g. navigation, graphs, code changes, etc.) should be developed in "feature branches" and merged (upon review) first into the develop branch for testing and then the main branch for production. Merging is done via Pull Requests followed by approved by an administrator.
 
 An example feature branching workflow:
 
